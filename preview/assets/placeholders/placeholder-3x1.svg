@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 500" width="1500" height="500" role="img" aria-label="Photo coming soon">
+<rect width="1500" height="500" fill="#F5ECDA"/>
+<rect x="22.5" y="22.5" width="1455.0" height="455.0" fill="none" stroke="#1F2F5C" stroke-width="3.00"/>
+<rect x="31.5" y="31.5" width="1437.0" height="437.0" fill="none" stroke="#1F2F5C" stroke-opacity=".35" stroke-width="1.80"/>
+<g transform="translate(0 0) "><g fill="none" stroke="#1F2F5C" stroke-width="3.00" stroke-linecap="round">
+<path d="M 12.0 138.0 C 15.0 67.5, 45.0 33.0, 93.0 24.0 C 117.0 19.5, 135.0 15.0, 147.0 12.0"/>
+</g>
+<g fill="#1F2F5C" fill-opacity=".85">
+<path d="M 25.5 93.0 q -24.0 -3.0 -15.0 -27.0 q 24.0 3.0 15.0 27.0 z"/>
+<path d="M 45.0 51.0 q -3.0 -25.5 22.5 -21.0 q 3.0 25.5 -22.5 21.0 z"/>
+<path d="M 87.0 28.5 q 3.0 24.0 27.0 16.5 q -3.0 -24.0 -27.0 -16.5 z"/>
+</g>
+<g fill="#A8392F"><circle cx="30.0" cy="30.0" r="6.8"/></g>
+<g fill="#E0A21B"><circle cx="30.0" cy="30.0" r="3.0"/></g></g><g transform="translate(1500 0) scale(-1,1)"><g fill="none" stroke="#1F2F5C" stroke-width="3.00" stroke-linecap="round">
+<path d="M 12.0 138.0 C 15.0 67.5, 45.0 33.0, 93.0 24.0 C 117.0 19.5, 135.0 15.0, 147.0 12.0"/>
+</g>
+<g fill="#1F2F5C" fill-opacity=".85">
+<path d="M 25.5 93.0 q -24.0 -3.0 -15.0 -27.0 q 24.0 3.0 15.0 27.0 z"/>
+<path d="M 45.0 51.0 q -3.0 -25.5 22.5 -21.0 q 3.0 25.5 -22.5 21.0 z"/>
+<path d="M 87.0 28.5 q 3.0 24.0 27.0 16.5 q -3.0 -24.0 -27.0 -16.5 z"/>
+</g>
+<g fill="#A8392F"><circle cx="30.0" cy="30.0" r="6.8"/></g>
+<g fill="#E0A21B"><circle cx="30.0" cy="30.0" r="3.0"/></g></g><g transform="translate(0 500) scale(1,-1)"><g fill="none" stroke="#1F2F5C" stroke-width="3.00" stroke-linecap="round">
+<path d="M 12.0 138.0 C 15.0 67.5, 45.0 33.0, 93.0 24.0 C 117.0 19.5, 135.0 15.0, 147.0 12.0"/>
+</g>
+<g fill="#1F2F5C" fill-opacity=".85">
+<path d="M 25.5 93.0 q -24.0 -3.0 -15.0 -27.0 q 24.0 3.0 15.0 27.0 z"/>
+<path d="M 45.0 51.0 q -3.0 -25.5 22.5 -21.0 q 3.0 25.5 -22.5 21.0 z"/>
+<path d="M 87.0 28.5 q 3.0 24.0 27.0 16.5 q -3.0 -24.0 -27.0 -16.5 z"/>
+</g>
+<g fill="#A8392F"><circle cx="30.0" cy="30.0" r="6.8"/></g>
+<g fill="#E0A21B"><circle cx="30.0" cy="30.0" r="3.0"/></g></g><g transform="translate(1500 500) scale(-1,-1)"><g fill="none" stroke="#1F2F5C" stroke-width="3.00" stroke-linecap="round">
+<path d="M 12.0 138.0 C 15.0 67.5, 45.0 33.0, 93.0 24.0 C 117.0 19.5, 135.0 15.0, 147.0 12.0"/>
+</g>
+<g fill="#1F2F5C" fill-opacity=".85">
+<path d="M 25.5 93.0 q -24.0 -3.0 -15.0 -27.0 q 24.0 3.0 15.0 27.0 z"/>
+<path d="M 45.0 51.0 q -3.0 -25.5 22.5 -21.0 q 3.0 25.5 -22.5 21.0 z"/>
+<path d="M 87.0 28.5 q 3.0 24.0 27.0 16.5 q -3.0 -24.0 -27.0 -16.5 z"/>
+</g>
+<g fill="#A8392F"><circle cx="30.0" cy="30.0" r="6.8"/></g>
+<g fill="#E0A21B"><circle cx="30.0" cy="30.0" r="3.0"/></g></g>
+<g transform="translate(750.0 226.6)"><path d="M 0 -17.5 L 17.5 0 L 0 17.5 L -17.5 0 Z" fill="none" stroke="#A8392F" stroke-width="3.00"/><circle r="4.9" fill="#E0A21B"/></g>
+<text x="750.0" y="269.5" text-anchor="middle" font-family="Jost, 'Helvetica Neue', Arial, sans-serif" font-size="26.0" letter-spacing="3.64" fill="#1F2F5C">PHOTO COMING SOON</text>
+</svg>

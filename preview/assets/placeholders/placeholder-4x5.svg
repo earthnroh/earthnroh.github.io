@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" role="img" aria-label="Photo coming soon">
+<rect width="800" height="1000" fill="#F5ECDA"/>
+<rect x="36.0" y="36.0" width="728.0" height="928.0" fill="none" stroke="#1F2F5C" stroke-width="4.80"/>
+<rect x="50.4" y="50.4" width="699.2" height="899.2" fill="none" stroke="#1F2F5C" stroke-opacity=".35" stroke-width="2.88"/>
+<g transform="translate(0 0) "><g fill="none" stroke="#1F2F5C" stroke-width="4.80" stroke-linecap="round">
+<path d="M 19.2 220.8 C 24.0 108.0, 72.0 52.8, 148.8 38.4 C 187.2 31.2, 216.0 24.0, 235.2 19.2"/>
+</g>
+<g fill="#1F2F5C" fill-opacity=".85">
+<path d="M 40.8 148.8 q -38.4 -4.8 -24.0 -43.2 q 38.4 4.8 24.0 43.2 z"/>
+<path d="M 72.0 81.6 q -4.8 -40.8 36.0 -33.6 q 4.8 40.8 -36.0 33.6 z"/>
+<path d="M 139.2 45.6 q 4.8 38.4 43.2 26.4 q -4.8 -38.4 -43.2 -26.4 z"/>
+</g>
+<g fill="#A8392F"><circle cx="48.0" cy="48.0" r="10.8"/></g>
+<g fill="#E0A21B"><circle cx="48.0" cy="48.0" r="4.8"/></g></g><g transform="translate(800 0) scale(-1,1)"><g fill="none" stroke="#1F2F5C" stroke-width="4.80" stroke-linecap="round">
+<path d="M 19.2 220.8 C 24.0 108.0, 72.0 52.8, 148.8 38.4 C 187.2 31.2, 216.0 24.0, 235.2 19.2"/>
+</g>
+<g fill="#1F2F5C" fill-opacity=".85">
+<path d="M 40.8 148.8 q -38.4 -4.8 -24.0 -43.2 q 38.4 4.8 24.0 43.2 z"/>
+<path d="M 72.0 81.6 q -4.8 -40.8 36.0 -33.6 q 4.8 40.8 -36.0 33.6 z"/>
+<path d="M 139.2 45.6 q 4.8 38.4 43.2 26.4 q -4.8 -38.4 -43.2 -26.4 z"/>
+</g>
+<g fill="#A8392F"><circle cx="48.0" cy="48.0" r="10.8"/></g>
+<g fill="#E0A21B"><circle cx="48.0" cy="48.0" r="4.8"/></g></g><g transform="translate(0 1000) scale(1,-1)"><g fill="none" stroke="#1F2F5C" stroke-width="4.80" stroke-linecap="round">
+<path d="M 19.2 220.8 C 24.0 108.0, 72.0 52.8, 148.8 38.4 C 187.2 31.2, 216.0 24.0, 235.2 19.2"/>
+</g>
+<g fill="#1F2F5C" fill-opacity=".85">
+<path d="M 40.8 148.8 q -38.4 -4.8 -24.0 -43.2 q 38.4 4.8 24.0 43.2 z"/>
+<path d="M 72.0 81.6 q -4.8 -40.8 36.0 -33.6 q 4.8 40.8 -36.0 33.6 z"/>
+<path d="M 139.2 45.6 q 4.8 38.4 43.2 26.4 q -4.8 -38.4 -43.2 -26.4 z"/>
+</g>
+<g fill="#A8392F"><circle cx="48.0" cy="48.0" r="10.8"/></g>
+<g fill="#E0A21B"><circle cx="48.0" cy="48.0" r="4.8"/></g></g><g transform="translate(800 1000) scale(-1,-1)"><g fill="none" stroke="#1F2F5C" stroke-width="4.80" stroke-linecap="round">
+<path d="M 19.2 220.8 C 24.0 108.0, 72.0 52.8, 148.8 38.4 C 187.2 31.2, 216.0 24.0, 235.2 19.2"/>
+</g>
+<g fill="#1F2F5C" fill-opacity=".85">
+<path d="M 40.8 148.8 q -38.4 -4.8 -24.0 -43.2 q 38.4 4.8 24.0 43.2 z"/>
+<path d="M 72.0 81.6 q -4.8 -40.8 36.0 -33.6 q 4.8 40.8 -36.0 33.6 z"/>
+<path d="M 139.2 45.6 q 4.8 38.4 43.2 26.4 q -4.8 -38.4 -43.2 -26.4 z"/>
+</g>
+<g fill="#A8392F"><circle cx="48.0" cy="48.0" r="10.8"/></g>
+<g fill="#E0A21B"><circle cx="48.0" cy="48.0" r="4.8"/></g></g>
+<g transform="translate(400.0 462.6)"><path d="M 0 -28.0 L 28.0 0 L 0 28.0 L -28.0 0 Z" fill="none" stroke="#A8392F" stroke-width="4.80"/><circle r="7.8" fill="#E0A21B"/></g>
+<text x="400.0" y="531.2" text-anchor="middle" font-family="Jost, 'Helvetica Neue', Arial, sans-serif" font-size="41.6" letter-spacing="5.82" fill="#1F2F5C">PHOTO COMING SOON</text>
+</svg>
